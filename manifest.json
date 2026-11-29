@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/traejiik/jellyfin-anidoki/development/docs/assets/branding/anidoki-card.png",
     "versions": [
       {
+        "version": "2.2.0.0",
+        "targetAbi": "12.4.0.0",
+        "changelog": "## What's Changed\n### Features\n* Polish the Matches pages and series popup, add a default tracker and toasts by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/115\n### Fixes\n* Stop offering to lower progress past the library's last episode by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/116\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.1.1...v2.2.0",
+        "timestamp": "2026-11-29T15:31:47Z",
+        "checksum": "50189b47c6ede60546e5d6b368c6c0f2",
+        "sourceUrl": "https://github.com/traejiik/jellyfin-anidoki/releases/download/v2.2.0/anidoki_2.2.0.0.zip"
+      },
+      {
         "version": "2.1.1.0",
         "targetAbi": "12.4.0.0",
         "changelog": "## What's Changed\n### Fixes\n* Fix movie matching, slow MAL loads and split seasons in the progress popup by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/114\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.1.0...v2.1.1",
