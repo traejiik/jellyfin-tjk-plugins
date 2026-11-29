@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/traejiik/jellyfin-anidoki/development/docs/assets/branding/anidoki-card.png",
     "versions": [
       {
+        "version": "2.1.1.0",
+        "targetAbi": "12.4.0.0",
+        "changelog": "## What's Changed\n### Fixes\n* Fix movie matching, slow MAL loads and split seasons in the progress popup by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/114\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.1.0...v2.1.1",
+        "timestamp": "2026-11-29T10:10:52Z",
+        "checksum": "c183b3aef8b76a410ecbbef996e81b6e",
+        "sourceUrl": "https://github.com/traejiik/jellyfin-anidoki/releases/download/v2.1.1/anidoki_2.1.1.0.zip"
+      },
+      {
         "version": "2.1.0.0",
         "targetAbi": "12.4.0.0",
         "changelog": "## What's Changed\n### Features\n* Edit your tracker progress and rating from a series page by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/98\n* See tracker matches and related anime in the progress popup by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/100\n* Browse your anime library in the progress popup by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/101\n* Open progress from the Jellyfin menu and Discord by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/102\n* Merge Related from every linked tracker by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/111\n* Polish the web UI and the progress popup's editor by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/112\n### Fixes\n* Skip Off libraries, tidy the AniDōki log file, and keep Kitsu signed in by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/103\n### Documentation\n* Describe the progress popup and fix what the 2.1 release check found by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/104\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.0.0...v2.1.0",
