@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/traejiik/jellyfin-anidoki/development/docs/assets/branding/anidoki-card.png",
     "versions": [
       {
+        "version": "2.3.0.0",
+        "targetAbi": "12.4.0.0",
+        "changelog": "## What's Changed\n### Features\n* Show page sections as underline tabs and stack settings on phones by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/118\n* Show a toast when a tracker was not updated by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/119\n* Undo a tracker update or edit progress from the toast by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/120\n* Send Discord only when Jellyfin could not show the result by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/121\n### Documentation\n* Describe Phase 7's toasts, Undo and Discord choice by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/122\n### Other changes\n* Rework Sync notifications and actions by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/123\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.2.0...v2.3.0",
+        "timestamp": "2026-12-05T09:39:13Z",
+        "checksum": "5b9a7037d3affbf4359c175d41d14b53",
+        "sourceUrl": "https://github.com/traejiik/jellyfin-anidoki/releases/download/v2.3.0/anidoki_2.3.0.0.zip"
+      },
+      {
         "version": "2.2.0.0",
         "targetAbi": "12.4.0.0",
         "changelog": "## What's Changed\n### Features\n* Polish the Matches pages and series popup, add a default tracker and toasts by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/115\n### Fixes\n* Stop offering to lower progress past the library's last episode by @traejiik in https://github.com/traejiik/jellyfin-anidoki/pull/116\n\n\n**Full Changelog**: https://github.com/traejiik/jellyfin-anidoki/compare/v2.1.1...v2.2.0",
